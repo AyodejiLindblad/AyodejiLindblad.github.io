@@ -64,7 +64,7 @@ I'm a fourth-year PhD student of [Tom Mrowka](https://math.mit.edu/~mrowka/) at 
 
 
 
-* Skein lasagna modules: notes from STOAT II. *[arXiv:2612.06028](https://arxiv.org/abs/2612.06028)*, 2026.  
+* [Skein lasagna modules: notes from STOAT II](https://arxiv.org/pdf/2612.06028). *[arXiv:2612.06028](https://arxiv.org/abs/2612.06028)*, 2026.  
 Joint with other participants of the [2026 Scottish Talbot On Algebra and Topology workshop on skein lasagna modules](https://sites.google.com/view/stoat-workshop/home), which was led by Qiuyu Ren and Mike Willis. I authored and presented a talk during the workshop, which was transcribed to the notes by [Luuk Stehouwer](https://luukstehouwer.com/). The talk covered handle attachments in the study of skein lasagna modules. My initial (rough) notes for the talk can be found [at this link](talks/Skein-lasagna-modules-and-handle-attachments.pdf).
 
 * Instanton Floer homology and applications. In *[New Structures in Low-Dimensional Topology](https://link.springer.com/book/9783032134936)*, Bolyai Society Mathematical Studies 1, Springer, Cham, 2026.  
