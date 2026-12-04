@@ -62,6 +62,11 @@ I'm a fourth-year PhD student of [Tom Mrowka](https://math.mit.edu/~mrowka/) at 
 <div id="expository" class="toc-jump"></div>
 **Expository:**
 
+
+
+* Skein lasagna modules: notes from STOAT II. *[arXiv:2612.06028](https://arxiv.org/abs/2612.06028)*, 2026.  
+Joint with other participants of the [Scottish Talbot On Algebra and Topology workshop on skein lasagna modules](https://sites.google.com/view/stoat-workshop/home) in 2026. I authored and presented a talk during the workshop, which was transcribed to the notes by [Luuk Stehouwer](https://luukstehouwer.com/). The talk covered handle attachments in the study of skein lasagna modules, and my own notes for the talk can be found [at this link](talks/Skein-lasagna-modules-and-handle-attachments.pdf).
+
 * Instanton Floer homology and applications. In *[New Structures in Low-Dimensional Topology](https://link.springer.com/book/9783032134936)*, Bolyai Society Mathematical Studies 1, Springer, Cham, 2026.  
 Joint with [John Baldwin](https://sites.google.com/bc.edu/john-baldwin/home), [Joye Chen](https://math.mit.edu/directory/profile.html?pid=2584), [Nathan Geist](https://www.bc.edu/bc-web/schools/morrissey/departments/math/people/grad-students/nathan-geist.html), [Tomasz Mrowka](https://math.mit.edu/~mrowka/), [Ollie Thakar](https://sites.google.com/math.harvard.edu/ollie-thakar/home). These notes, which follow a mini-course presented by John Baldwin and Tomasz Mrowka at the meeting *New Structures in Low-Dimensional Topology* in Budapest, define instanton Floer homology--a powerful 3-manifold invariant--and discuss applications to sutured manifolds and knot theory.
 
