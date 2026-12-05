@@ -40,7 +40,7 @@ Welcome to the website for the Spring 2027 iteration of the MIT Geometry & Topol
 
 **February 8.** [Speaker TBD](), Institution.
 
-**February 16 (TUESDAY).** [Speaker TBD](), Institution.
+**TUESDAY, February 16.** [Speaker TBD](), Institution.
 
 **February 22.** [Speaker TBD](), Institution.
 
