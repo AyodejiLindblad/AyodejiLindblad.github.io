@@ -116,10 +116,18 @@ Work with Kotelskiy and Zibrowius reformulates Bar-Natan’s relative version of
 Skein lasagna modules are a rapidly evolving tool developed for the study of 4-manifolds. We'll begin with a unified presentation of handle attachments for this 4-manifold invariant (defined with any suitable link theory), which generalizes existing formulae of Chen, Manolescu-Neithalath, Manolescu-Walker-Wedrich, and Ren-Willis; and end with an application to Gluck twisting. Time permitting, we'll discuss an extension of the first result to a variant of skein lasagna modules due to Ren-Sullivan-Wedrich-Willis-Zhang. (The first result is joint work with Gage Martin and Mary Stelow, the second is upcoming solo-work, and third is upcoming joint work with Gage Martin.)
 </p>
     
-**December 7.** [Chris Scaduto](https://www.math.miami.edu/~cscaduto/index.html), University of Miami.
+**December 7.** [Chris Scaduto](https://www.math.miami.edu/~cscaduto/index.html), University of Miami - *On symplectic aspects of SU(2) character varieties for punctured surfaces*.
+
+<p style="margin-left: 2em;">
+The moduli space of flat SU(2) connections on a Riemann surface with an odd number of punctures, with traceless holonomy around the punctures, is a smooth symplectic manifold that has been studied in many contexts. I will explain how the symplectic topology of this moduli space is intimately related to the topology on the Riemann surface itself. The methods that are used are drawn from Yang-Mills instanton gauge theory and the topology of Heegaard splittings of 3-manifolds with trivalent embedded graphs. This is based on joint work with Ali Daemi.
+</p>
     
     
-**December 14.** [Dave Auckly](https://www.math.ksu.edu/~dav/), Kansas State University.
+**December 14.** [Dave Auckly](https://www.math.ksu.edu/~dav/), Kansas State University - *Smoothly equivalent, topologically isotopic surfaces that are still not smoothly isotopic*.
+
+<p style="margin-left: 2em;">
+We will describe a construction of distinct smooth embeddings that are still closely related. Our description will include corresponding banded unlink diagrams. We will then demonstrate how a parameterized wall-crossing argument may be used to prove that the embeddings are not smoothly isotopic.
+</p>
 
 
 ---
