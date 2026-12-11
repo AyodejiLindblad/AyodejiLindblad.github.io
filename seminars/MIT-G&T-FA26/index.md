@@ -126,7 +126,7 @@ The moduli space of flat SU(2) connections on a Riemann surface with an odd numb
 **December 14.** [Dave Auckly](https://www.math.ksu.edu/~dav/), Kansas State University - *Smoothly equivalent, topologically isotopic surfaces that are still not smoothly isotopic*.
 
 <p style="margin-left: 2em;">
-We will describe a construction of distinct smooth embeddings that are still closely related. Our description will include corresponding banded unlink diagrams. We will then demonstrate how a parameterized wall-crossing argument may be used to prove that the embeddings are not smoothly isotopic. This is joint work with Konno, Mukherjee, Ruberman and Taniguchi
+We will describe a construction of distinct smooth embeddings that are still closely related. Our description will include corresponding banded unlink diagrams. We will then demonstrate how a parameterized wall-crossing argument may be used to prove that the embeddings are not smoothly isotopic. This is joint work with Konno, Mukherjee, Ruberman and Taniguchi.
 </p>
 
 
