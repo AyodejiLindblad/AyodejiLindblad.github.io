@@ -40,7 +40,7 @@ Welcome to the website for the Spring 2027 iteration of the MIT Geometry & Topol
 
 **February 8.** [Speaker TBD](), Institution.
 
-**TUESDAY, February 16.** [Speaker TBD](), Institution.
+**TUESDAY, February 16.** [Remy Bohm](https://web.ma.utexas.edu/users/nhb469/), The University of Texas at Austin.
 
 **February 22.** [Speaker TBD](), Institution.
 
