@@ -89,7 +89,7 @@ I will begin by reviewing some constructions of knotted surfaces and surveying p
 </p>
     
 
-**November 9.** [Richard Bamler](https://rbamler.github.io/), University of California Berkeley - *Ancient cylindrical mean curvature flows and the Mean Convex Neighborhood Conjecture*.
+**November 9.** [Richard Bamler](https://rbamler.github.io/), University of California, Berkeley - *Ancient cylindrical mean curvature flows and the Mean Convex Neighborhood Conjecture*.
 
 <p style="margin-left: 2em;">
 We resolve the Mean Convex Neighborhood Conjecture for mean curvature flows in all dimensions and for all types of cylindrical singularities. Specifically, we show that if the tangent flow at a singular point is a multiplicity-one cylinder, then in a neighborhood of that point the flow is mean-convex, its time-slices arise as level sets of a continuous function, and all nearby tangent flows are cylindrical. Moreover, we establish a canonical neighborhood theorem near such points, which characterizes the flow via local models. Our proof relies on a complete classification of ancient, asymptotically cylindrical flows. We prove that any such flow is non-collapsed, convex, rotationally symmetric, and belongs to one of three canonical families: ancient ovals, the bowl soliton, or the flying wing translating solitons.
