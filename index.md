@@ -31,7 +31,7 @@ layout: default
 
 **Welcome to my website.**
 
-I'm a fourth-year PhD student of [Tom Mrowka](https://math.mit.edu/~mrowka/) at [MIT](https://math.mit.edu/directory/profile.html?pid=2594) with interests in low-dimensional topology (especially diffeomorphisms and gauge theory in dimension 4) and discrete geometry. My research has been supported by the [MIT Dean of Science Fellowship](https://science.mit.edu/about/awards/deans-fellowship-program/). Previously, I graduated from MIT with a BS in mathematics. You can reach me at [my_first_name@mit.edu](mailto:my_first_name@mit.edu) and can find my [CV at this link](Ayodeji-Lindblad-CV.pdf).
+I'm a fourth-year PhD student of [Tom Mrowka](https://math.mit.edu/~mrowka/) at [MIT](https://math.mit.edu/directory/profile.html?pid=2594) with interests in low-dimensional topology (especially diffeomorphisms and gauge theory in dimension 4) and discrete geometry. My research has been supported by the [MIT Dean of Science Fellowship](https://science.mit.edu/about/awards/deans-fellowship-program/). Previously, I graduated from MIT with a BS in mathematics. You can find my [CV at this link](Ayodeji-Lindblad-CV.pdf) and my [Google Scholar page at this link](https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AD5itArqcKBJ_dwtsvuNlLcU9poEuCgkc_fpm0itEqGk8oghAp1SMlEtwM2IwMcqSG98jW9pz1DIeE1BzTfW3-QZHlc-LZTjtVQdAoKOHPc&user=QEG0ZxsAAAAJ). To reach me, please email [my_first_name@mit.edu](mailto:my_first_name@mit.edu).
 
 
 ---
