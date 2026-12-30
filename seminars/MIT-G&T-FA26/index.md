@@ -132,10 +132,11 @@ We will describe a construction of distinct smooth embeddings that are still clo
 
 ---
 
-**Other seminars & past years:**
+**Other semesters & seminars:**
 
 * [Boston area topology seminars](https://calendar.google.com/calendar/u/0/embed?src=028i07liimdqltnn999mpdqek4@group.calendar.google.com&ctz=America/New_York&gsessionid=OK)
 
+* [Spring 2027](https://www.low-dim.top/seminars/MIT-G&T-SP27/)
 
 * [Spring 2026](https://sites.google.com/view/isabellakhan/mit-gt-seminar-spring-2026)
 
