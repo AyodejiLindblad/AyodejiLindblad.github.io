@@ -68,7 +68,7 @@ Welcome to the website for the Spring 2027 iteration of the MIT Geometry & Topol
 
 ---
 
-**Other seminars & past years:**
+**Other semesters & seminars:**
 
 * [Boston area topology seminars](https://calendar.google.com/calendar/u/0/embed?src=028i07liimdqltnn999mpdqek4@group.calendar.google.com&ctz=America/New_York&gsessionid=OK)
 
