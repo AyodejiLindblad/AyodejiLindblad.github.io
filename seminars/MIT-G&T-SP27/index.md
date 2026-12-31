@@ -52,9 +52,9 @@ Welcome to the website for the Spring 2027 iteration of the MIT Geometry & Topol
 
 **March 22.** No speaker - *Spring Break*.
 
-**March 29.** [Speaker TBD](), Institution.
+**March 29.** [Mike Miller Eismeier](https://millereismeier.github.io/), University of Vermont, Academia Sinica.
 
-**April 5.** [Speaker TBD](), Institution.
+**April 5.** [Nathan Dunfield](https://nmd.web.illinois.edu/), University of Illinois Urbana-Champaign.
 
 **April 12.** [Speaker TBD](), Institution.
 
